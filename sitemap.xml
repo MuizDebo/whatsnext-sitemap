@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://whatsnext.buzz/</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://whatsnext.buzz/events</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://whatsnext.buzz/carlsbad/events</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://whatsnext.buzz/san-marcos/events</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://whatsnext.buzz/escondido/events</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://whatsnext.buzz/bonsall/events</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://whatsnext.buzz/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/events</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/carlsbad/events</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/san-marcos/events</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/escondido/events</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/bonsall/events</loc><lastmod>2026-01-18</lastmod></url>
   <url><loc>https://whatsnext.buzz/westkauaisun</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://whatsnext.buzz/whatsnext</loc><lastmod>2026-10-22</lastmod></url>
   <url><loc>https://whatsnext.buzz/artmagicstudio</loc><lastmod>2026-11-21</lastmod></url>
@@ -16,129 +16,272 @@
   <url><loc>https://whatsnext.buzz/arcanabrewing</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://whatsnext.buzz/ebikeagogo</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://whatsnext.buzz/yaralingerieboutique</loc><lastmod>2026-11-24</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/trivia-night-at-tap-that</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/table-vista-community-clinic-prenatal-services</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/escondido/events/money-101-knowledge-nibbles</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/mending-meetup-w-good-neighbor-thrift</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/country-swing-inzane</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/gingerbread-dam-speakeasy</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/pickleball-and-pints</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/san-marcos/events/knights-of-the-chess-table</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/beginner-ukulele</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/salsa-cumbia-bachata-dancing-inzane</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/bereavement-support-group</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/the-tell-all-a-public-event-for-writers</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/live-music-at-the-jazzy-wishbone</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/holiday-gift-market</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/family-storytime</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/san-marcos/events/free-english-class-for-adults-clase-de-ingl-s-gratis-para-adultos</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/mastermind-meeting</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/star-theatre-co-presents-annie-jr</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/fix-it-fridays</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/carlsbad/events/int-l-cafe-at-pure-project-carlsbad</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/escondido/events/fridays-with-friends-beer-tasting</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/mah-jong</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/salsa-bachata-dance-class-latin-night-with-dj-gato-junkyard-oceanside</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/trivia-night-biergarden</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/teen-service-learning-orientation</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/creating-through-the-cancer-journey</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/black-ink-painting-w-brenda</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/carlsbad/events/professional-networking-opportunity</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/san-marcos/events/palomar-college-art-sale</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/epoxy-resin-marble-crystals-cheeseboard-oceanside</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/bingo-night-at-booze-bros</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/karaoke-night-at-arrowood-golf-course</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/top-gun-house-light-extravaganza</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/buddhist-mindful-meditation-group-all-are-welcome</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/north-county-coders-in-person</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/carlsbad/events/carlsbad-boardgame-meetup</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/tai-chi-for-flow-mastery</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/san-marcos/events/tuesday-evening-climb-at-mesa-rim-in-san-marcos</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/misadventure-co-live-music-every-friday-saturday</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/table-25-oceanside-foodies-new-friends</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/tour-of-oldest-tropical-food-forest-in-the-western-us</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/kids-in-the-garden-class</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/north-county-fishermen-s-market</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/all-cancer-support-group</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/drag-queen-bingo</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/fit-fab-and-fun</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/monthly-food-distribution-w-feeding-sd-vcc</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/healthy-habits-hub</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/trivia-night-at-arrowood-golf-course</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/fun-belly-dance-class-saturdays-12-noon-classical-fusion</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/el-camino-rotary-luau</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/clases-de-ciudadan-a-por-vas-escuela-para-adultos</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/create-a-fairy-garden</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/line-dancing-lessons-practice</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/trivia-night-at-cococabana</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/pickleball</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/san-marcos/events/fiction-addiction-san-marcos-book-club</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/make-your-own-fabric-ornament</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/escondido/events/red-cross-adult-pediatric-first-aid-cpr-aed-class-in-escondido</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/caregivers-support-group</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/line-dancing-thursdays-inzane</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/sunday-leathercrafting-workshops</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/usc-marshall-alumni-sd-north-county-luncheon-vista-village-pub</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/san-marcos/events/gingerbread-house-class-with-chef-christophe</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/casual-chess-board-games-every-thursday-in-vista</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/misadventure-co-trivia-night-every-wednesday-night</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/san-marcos/events/adult-watercolor-class</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/dungeons-and-dragons-night-at-twisted-horn</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/oceanside-shock-hockey-home-game-at-frontwave-arena</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/san-marcos/events/san-marcos-local-authors-group-meeting</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/holiday-lights-at-agsem</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/san-marcos/events/tots-and-blocks</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/tween-time</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/accelerate-growth-connect-north-county-san-diego</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/carlsbad/events/coastal-connectors-networking-event-strengthen-your-business-connections</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/oceanside-s-certified-farmer-s-market</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/line-dancing-class</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/vista-ca-gloria-mcclellen-adult-activity-resorce-center-free-tai-chi</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/carlsbad/events/thursday-trivia-black-rail-carlsbad</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/teen-film-afternoon</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/sunset-trivia-at-green-cheek-beer-co</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/comedy-night-at-privateer-coal-fire-pizza</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/chair-yoga-for-adults</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/junior-seau-beach-community-center-free-tai-chi</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/carlsbad/events/adventures-arcana-brewing-d-d</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/coloring-club</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/misadventure-co-murder-mystery-night</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/comedy-night-in-fallbrook</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/conversational-spanish-class</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/carlsbad/events/test-our-space-and-meet-the-neighbors</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/san-marcos/events/crochet-and-knit-club</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/carlsbad/events/beach-yoga</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/the-nightmare-before-christmas-workshop</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/pinochle</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/san-marcos/events/baby-storytime</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/silent-disco-neon-glow-paint-experience</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/monthly-crochet-circle</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/carlsbad/events/poinsettia-park-drills-rally</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/twisted-trivia-at-the-surf-club</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/bridge-full-version</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/baby-storytime</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/san-diego-clippers-home-game-at-frontwave-arena</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/escondido/events/blood-on-the-clocktower-at-barley-sword-escondido</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/escondido/events/find-your-party-barley-sword-escondido</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/carlsbad/events/as-you-like-it</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/escondido/events/connect-to-nature-yoga-guided-hike-series</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/trivia-508-tavern</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/escondido/events/red-cross-basic-life-support-class-in-escondido</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/content-clicks</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/beginning-line-dancing-class</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/bilingual-storytime-cantos-y-cuentos-biling-es</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/vista-farmers-market</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/gentle-yoga-for-adults</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/san-marcos/events/family-storytime</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/preschool-playtime</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/escondido/events/guided-open-play-escondido-ca</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/san-marcos/events/palomar-college-winter-art-sale</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/malis-be-well-yoga-class</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/north-county-parkinson-s-support-group</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/san-diego-nerd-night-at-twisted-horn</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/tai-chi-for-mobility</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/the-croome-bros-live-in-vista-california</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/karaoke-nights-at-junkyard-sports-bar-grill</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/san-marcos/events/cafecito-latino-business-networking-en-espa-ol-north-county-san-marcos</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/carlsbad/events/saturdaze-sound-social</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/ecstatic-dance-the-ecstatic-tribe-san-diego-vista</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/agsem-s-holiday-lights</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/trivia-night-at-mission-ave-bar-and-grill</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/escondido/events/meditation</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/boots-at-the-yard</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/social-bridge</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/monthly-mindfulness-finding-peace-in-busy-stressful-times</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/watercolor-animal-developing-self-discipline-through-art</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/tai-chi-for-arthritis-and-fall-prevention</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/insight-book-club</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/monday-funday-activities-for-adults-w-disabilities</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/carlsbad/events/adventures-boarding-home-cafe-daggerheart</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/san-marcos/events/coffee-connections</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/escondido/events/wake-up-escondido</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/watercolor-wednesdays-at-oceanside-art-collective</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/san-marcos/events/vcc-prenatal-services-information-table</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/holiday-mercato-mellano-farm-stand</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/government-affairs-meeting</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/reins-cares-equine-therapy-support-group</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/first-friday-at-tremont-collective</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/table-alpha-project</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/accelerated-networking-events-ewomen-san-diego-chapter</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/fallbrook-ballroom-dance-club-every-friday-5-30-7-30pm</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/epoxy-resin-art-workshop-introductory-class-ocean-cheese-board-o-side</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/escondido/events/coffee-afro-art-storytime</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/rooftop-yoga-at-cococabana</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/carlsbad/events/sunday-stretch-sound-by-the-sea</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/escondido/events/east-valley-parkway-business-district-merchant-meeting</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/carlsbad/events/trivia-night-pharmaca28</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/rx-ballroom-class</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/alcohol-ink-workshop-wine-glasses-or-coasters-oceanside</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/san-marcos/events/cultural-connections-book-club</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/mensual-de-mindfulness-encontrando-paz-en-tiempos-ocupados-y-estresantes</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/wcv-book-club</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/san-marcos/events/preschool-dance-party</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/carlsbad/events/free-santa-photos-at-plaza-paseo-real</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/table-blue-shield-totaldual-dsnp-health-plan</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/exercise-class</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/argentine-tango-by-the-beach-oceanside</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/adult-ceramics-class-with-alex</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/farm-fridays-kids-on-the-farm</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/acbl-bridge-set-fee</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/tai-chi-for-arthritis-fall-prevention</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/just-breathe</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/sounds-of-the-season</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/lego-builders-club</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/live-music-at-coomber-craft-wines</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/trivia-night-at-south-o-brewery</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/misadventure-co-industry-night-every-monday-night</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/epoxy-resin-art-gorgeous-geode-coasters-oceanside</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/holiday-breads-of-the-world-workshop-at-weir-beer-vista</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/kids-crafternoon</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/trivia-night-at-tony-s-at-the-harbor</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/san-marcos/events/paws-to-read</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/social-pickleball-in-oceanside</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/good-neighbor-origami-fundraiser</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/red-cross-blood-drive</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/carlsbad/events/cacao-tasting-experience-in-carlsbad-taste-peru-s-finest-cacao</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/bridge</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/pathways-to-citizenship-tutoring-hour</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/ocean-sea-glass-and-resin-art-workshop-painting-oceanside</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/friday-night-comedy</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/tremble-clefs</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/san-marcos/events/japanese-storytime</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/the-notorious-brunch-hip-hop-brunch-at-junkyard-sports-bar</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/table-edd-job-help-b-squeda-de-trabajo-por-edd</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/2026-quarterly-guild-salons</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/floral-fusion-resin-art-class-casting-dry-flowers-and-fruits-oceanside</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/twisted-trivia</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/latin-tuesdays</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/san-marcos/events/edd-job-help-b-squeda-de-trabajo-por-edd-tabling</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/carlsbad/events/adventures-boarding-home-cafe-d-d</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/san-marcos/events/happy-hour-and-live-music-at-twin-oaks-golf-course</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/san-marcos/events/blood-drive</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/karaoke-night-at-tap-that</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/trivia-night-the-meantime</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/ged-test-preparation-math-science</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/sample-sale-tavi-toesox-vooray-mizu</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/cat-kitten-cuddle-hours</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/mommy-baby-sound-bath</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/san-marcos/events/holiday-program</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/fun-friday-social-recreation</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/find-your-calm</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/senior-book-club</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/classic-fusion-belly-dance-classes-fun-fitness-performance</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/mystic-soul-ritual-shop-spiritual-faire</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/cyber-seniors-job-skills-technology-training</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/trivia-night-at-kilowatt-oceanside</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/christmas-light-show-spectacular-2026-at-calvary-chapel</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/paint-sip-at-green-cheek-beer-co</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/the-woman-s-club-of-vista-monthly-meeting</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/trivia-night-at-hangar76</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/escondido/events/find-your-voice-a-speaking-circle-for-intuitives-and-lightworkers</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/yoga-at-the-grange-with-sage-yoga-studios</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/oceanside-theatre-company-presents-high-school-musical</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/carlsbad/events/foodies-new-friends-carlsbad-giving-back-edition</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/leathercrafting-stamping-bar</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/wizard-wednesday-pinball-tournament</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/the-lion-in-winter</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/a-simple-life-walking-with-the-daodejing-tao-te-ching</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://whatsnext.buzz/fallbrook/events/holiday-show-2026-11-13</loc><lastmod>2026-11-13</lastmod></url>
   <url><loc>https://whatsnext.buzz/san-marcos/events/live-music-straight-jazz-no-chaser-2026-11-28</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://whatsnext.buzz/carlsbad/events/rhea-lana-s-of-north-coast-san-diego-fall-winter-shopping-event-2026-12-03</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/trivia-night-at-tap-that-5-2026-12-09</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://whatsnext.buzz/vista/events/modern-mystics-2026-12-09</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/chanukah-celebration-menorah-lighting-2026-12-09</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://whatsnext.buzz/vista/events/teen-frenzy-2026-12-09</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://whatsnext.buzz/vista/events/craft-sm-rg-sbord-2026-12-09</loc><lastmod>2026-11-21</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/pathways-to-citizenship-tutoring-hour-4-2026-12-09</loc><lastmod>2026-11-21</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/kids-crafternoon-2-2026-12-09</loc><lastmod>2026-11-21</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/salsa-cumbia-bachata-dancing-inzane-5-2026-12-09</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/comedy-show-at-swami-s-oceanside-2026-12-09</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/christmas-light-show-spectacular-2026-at-calvary-chapel-9-2026-12-09</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://whatsnext.buzz/san-marcos/events/plates-for-8-networking-lunch-brickman-s-2026-12-09</loc><lastmod>2026-11-21</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/pinochle-8-2026-12-09</loc><lastmod>2026-11-21</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/mah-jong-8-2026-12-09</loc><lastmod>2026-11-21</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/tremble-clefs-4-2026-12-09</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://whatsnext.buzz/fallbrook/events/senior-of-the-month-celebration-all-2026-seniors-of-the-month-2026-12-09</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/exercise-class-11-2026-12-09</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://whatsnext.buzz/vista/events/holiday-business-mixer-at-moonlight-studios-2026-12-09</loc><lastmod>2026-11-21</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/live-music-at-coomber-craft-wines-30-2026-12-09</loc><lastmod>2026-11-21</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/live-music-at-the-jazzy-wishbone-21-2026-12-09</loc><lastmod>2026-11-21</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/the-woman-s-club-of-vista-monthly-meeting-2-2026-12-09</loc><lastmod>2026-11-21</lastmod></url>
-  <url><loc>https://whatsnext.buzz/san-marcos/events/baby-storytime-6-2026-12-09</loc><lastmod>2026-11-21</lastmod></url>
-  <url><loc>https://whatsnext.buzz/san-marcos/events/happy-hour-and-live-music-at-twin-oaks-golf-course-5-2026-12-09</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://whatsnext.buzz/escondido/events/christmas-kick-off-2026-12-09</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://whatsnext.buzz/vista/events/holiday-sip-and-swap-2026-12-09</loc><lastmod>2026-11-21</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/misadventure-co-trivia-night-every-wednesday-night-5-2026-12-09</loc><lastmod>2026-11-21</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/conversational-spanish-class-4-2026-12-09</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://whatsnext.buzz/fallbrook/events/senior-of-the-month-celebration-2026-12-09</loc><lastmod>2026-11-21</lastmod></url>
-  <url><loc>https://whatsnext.buzz/san-marcos/events/san-marcos-local-authors-group-meeting-4-2026-12-09</loc><lastmod>2026-11-21</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/monthly-crochet-circle-3-2026-12-09</loc><lastmod>2026-11-21</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/trivia-night-at-arrowood-golf-course-5-2026-12-09</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/mocktail-mingle-tinder-present-are-you-up-north-county-2026-12-09</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/the-plot-holiday-market-2026-12-09</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/top-gun-house-light-extravaganza-26-2026-12-09</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://whatsnext.buzz/carlsbad/events/drag-queen-bingo-5-2026-12-09</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://whatsnext.buzz/san-marcos/events/bites-and-business-san-marcos-2026-12-09</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://whatsnext.buzz/carlsbad/events/12-09-amplified-studios-open-mic-december-2026-2026-12-09</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://whatsnext.buzz/escondido/events/leadership-luncheon-2026-12-09</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/bingo-night-belching-beaver-brewery-5-2026-12-10</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://whatsnext.buzz/carlsbad/events/carlsbad-speed-dating-for-singles-age-55-ca-at-arcana-brewing-company-2026-12-10</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/flow-tide-sessions-new-moon-series-12-10-2026-12-10</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://whatsnext.buzz/san-marcos/events/crochet-and-knit-club-4-2026-12-10</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/bingo-night-at-booze-bros-5-2026-12-10</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/karaoke-night-at-tap-that-5-2026-12-10</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/trivia-508-tavern-5-2026-12-10</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/rooftop-yoga-at-cococabana-5-2026-12-10</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/christmas-light-show-spectacular-2026-at-calvary-chapel-10-2026-12-10</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/star-theatre-co-presents-annie-jr-2026-12-10</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://whatsnext.buzz/vista/events/cafecito-latino-networking-en-espanol-north-county-vista-2nd-jueves-dec-2026-12-10</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://whatsnext.buzz/escondido/events/16th-annual-community-in-unity-2026-12-10</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/line-dancing-class-8-2026-12-10</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/social-bridge-4-2026-12-10</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/holiday-gift-market-2-2026-12-10</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/paint-and-bedazzle-a-ceramic-christmas-tree-2026-12-10</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://whatsnext.buzz/carlsbad/events/don-fulano-tequila-dinner-2026-12-10</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/bereavement-support-group-4-2026-12-10</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/tai-chi-for-flow-mastery-4-2026-12-10</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/oceanside-s-certified-farmer-s-market-5-2026-12-10</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/table-vista-community-clinic-prenatal-services-2-2026-12-10</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/beginning-line-dancing-class-8-2026-12-10</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://whatsnext.buzz/fallbrook/events/dementia-support-group-meeting-2026-12-10</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/ged-test-preparation-math-science-9-2026-12-10</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://whatsnext.buzz/san-marcos/events/family-storytime-6-2026-12-10</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/acbl-bridge-set-fee-4-2026-12-10</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/lego-builders-club-2-2026-12-10</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/live-music-at-coomber-craft-wines-31-2026-12-10</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/bilingual-storytime-cantos-y-cuentos-biling-es-2-2026-12-10</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://whatsnext.buzz/san-marcos/events/free-english-class-for-adults-clase-de-ingl-s-gratis-para-adultos-8-2026-12-10</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/teen-film-afternoon-4-2026-12-10</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/the-human-instrument-2026-12-10</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/gentle-yoga-for-adults-2-2026-12-10</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://whatsnext.buzz/san-marcos/events/holiday-mixer-elite-flooring-center-design-2026-12-10</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/line-dancing-thursdays-inzane-5-2026-12-10</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/hudson-westbrook-hits-me-tour-2026-at-frontwave-arena-2026-12-10</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/rx-ballroom-class-9-2026-12-10</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/coffee-chat-2026-12-10</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://whatsnext.buzz/vista/events/cafecito-networking-vista-2nd-thursday-dec-2026-12-10</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/zumba-4-2026-12-10</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/volume-up-san-diego-stories-oceanside-2026-12-11</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/star-theatre-co-presents-annie-jr-2-2026-12-11</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://whatsnext.buzz/fallbrook/events/classic-movie-night-a-christmas-story-1983-2026-12-11</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/live-music-at-the-pour-house-9-2026-12-11</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/christmas-light-show-spectacular-2026-at-calvary-chapel-11-2026-12-11</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/live-music-at-the-jazzy-wishbone-23-2026-12-11</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/bridge-4-2026-12-11</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/exercise-class-12-2026-12-11</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/create-a-fairy-garden-3-2026-12-11</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/holiday-lights-at-agsem-2-2026-12-11</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/the-emo-night-before-christmas-2026-12-11</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/beginner-ukulele-2-2026-12-11</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://whatsnext.buzz/escondido/events/connect-to-nature-yoga-guided-hike-series-3-2026-12-11</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://whatsnext.buzz/escondido/events/wake-up-escondido-2-2026-12-11</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://whatsnext.buzz/san-marcos/events/tots-and-blocks-4-2026-12-11</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/fix-it-fridays-5-2026-12-11</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/live-music-at-coomber-craft-wines-32-2026-12-11</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/table-blue-shield-totaldual-dsnp-health-plan-2-2026-12-11</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/live-music-at-junkyard-sports-bar-grill-10-2026-12-11</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://whatsnext.buzz/carlsbad/events/1222-oceanfront-a-black-family-christmas-concert-reading-2026-12-11</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://whatsnext.buzz/san-marcos/events/sensory-storytime-2026-12-11</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/karaoke-night-at-arrowood-golf-course-3-2026-12-11</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/misadventure-co-live-music-every-friday-saturday-9-2026-12-11</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/san-diego-clippers-home-game-at-frontwave-arena-5-2026-12-11</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/friday-night-comedy-5-2026-12-11</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/top-gun-house-light-extravaganza-28-2026-12-11</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/agsem-s-holiday-lights-3-2026-12-11</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://whatsnext.buzz/carlsbad/events/save-the-bots-2026-12-11</loc><lastmod>2026-11-25</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/gingerbread-dam-speakeasy-3-2026-12-11</loc><lastmod>2026-11-25</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/gingerbread-dam-speakeasy-4-2026-12-12</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://whatsnext.buzz/escondido/events/13th-annual-toy-drive-and-christmas-party-2026-12-12</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://whatsnext.buzz/carlsbad/events/the-gift-of-presence-sound-bath-with-sunset-serenity-2026-12-12</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://whatsnext.buzz/escondido/events/held-by-the-same-light-a-three-woman-exhibition-2026-12-12</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/enlighted-fashion-show-party-2026-12-12</loc><lastmod>2026-11-25</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/christmas-light-show-spectacular-2026-at-calvary-chapel-12-2026-12-12</loc><lastmod>2026-11-25</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/san-diego-clippers-home-game-at-frontwave-arena-6-2026-12-12</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://whatsnext.buzz/vista/events/rims-reading-reindeers-2026-12-12</loc><lastmod>2026-11-25</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/misadventure-co-live-music-every-friday-saturday-10-2026-12-12</loc><lastmod>2026-11-25</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/ecstatic-dance-the-ecstatic-tribe-san-diego-vista-2-2026-12-12</loc><lastmod>2026-11-25</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/silent-disco-neon-glow-paint-experience-3-2026-12-12</loc><lastmod>2026-11-25</lastmod></url>
-  <url><loc>https://whatsnext.buzz/carlsbad/events/san-diego-sabers-vs-salt-lake-ghost-riders-2026-12-12</loc><lastmod>2026-11-25</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/top-gun-house-light-extravaganza-29-2026-12-12</loc><lastmod>2026-11-25</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/epoxy-resin-art-class-ocean-cheese-board-classic-oceanside-3-2026-12-12</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://whatsnext.buzz/escondido/events/1st-north-county-atc-artists-trading-card-swap-at-colabcrafts-2026-12-12</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://whatsnext.buzz/carlsbad/events/christmas-under-the-stars-2026-12-12</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://whatsnext.buzz/fallbrook/events/2026-quarterly-guild-december-party-ugly-art-white-elephant-potluck-2026-12-12</loc><lastmod>2026-11-26</lastmod></url>
@@ -149,43 +292,27 @@
   <url><loc>https://whatsnext.buzz/fallbrook/events/i-love-a-clean-san-diego-community-clean-up-2026-12-12</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/boat-rides-with-santa-2026-12-12</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://whatsnext.buzz/vista/events/rancho-christmas-2026-12-12</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/star-theatre-co-presents-annie-jr-3-2026-12-12</loc><lastmod>2026-11-25</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/kids-in-the-garden-class-2-2026-12-12</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/oceanside-harbor-parade-of-lights-2026-12-12</loc><lastmod>2026-11-25</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/live-music-at-the-jazzy-wishbone-24-2026-12-12</loc><lastmod>2026-11-25</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/live-music-at-coomber-craft-wines-33-2026-12-12</loc><lastmod>2026-11-25</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/live-music-at-the-pour-house-10-2026-12-12</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://whatsnext.buzz/fallbrook/events/zz-king-live-on-stage-2026-12-12</loc><lastmod>2026-11-25</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/floral-fusion-resin-art-class-casting-dry-flowers-and-fruits-oceanside-4-2026-12-12</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://whatsnext.buzz/vista/events/santa-paws-wreath-2026-12-12</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://whatsnext.buzz/escondido/events/colors-of-winter-joanne-sullivan-gallery-reception-2026-12-12</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://whatsnext.buzz/vista/events/movie-night-pizza-vista-2026-12-12</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/2026-quarterly-guild-salons-2-2026-12-12</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://whatsnext.buzz/escondido/events/christmas-cookie-decorating-class-2026-12-12</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/holiday-floral-coasters-and-trinket-trays-epoxy-resin-art-oceanside-2026-12-12</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://whatsnext.buzz/escondido/events/hike-a-thon-fundraiser-to-reopen-deer-park-2026-12-12</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/agsem-s-holiday-lights-4-2026-12-12</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://whatsnext.buzz/carlsbad/events/calabio-twins-fadrait-mysidia-wrought-violuminescence-2026-12-12</loc><lastmod>2026-11-25</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/vista-farmers-market-5-2026-12-12</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/the-taco-5k-2026-12-12</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/oceanside-coastal-markers-vendors-market-2026-12-12</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://whatsnext.buzz/san-marcos/events/cultural-connections-book-club-2-2026-12-12</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://whatsnext.buzz/san-marcos/events/gingerbread-house-class-with-chef-christophe-2-2026-12-12</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://whatsnext.buzz/escondido/events/winter-wreath-making-class-12-12-12-2pm-at-the-prism-pendulum-2026-12-12</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://whatsnext.buzz/carlsbad/events/2026-all-stripes-christmas-toy-ride-party-2026-12-12</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://whatsnext.buzz/san-marcos/events/the-growth-collective-s-first-meet-greet-2026-12-12</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://whatsnext.buzz/fallbrook/events/december-quarterly-guild-meeting-ugly-art-white-elephant-potluck-2026-12-12</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://whatsnext.buzz/vista/events/dark-x-mas-art-show-2026-12-12</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/sounds-of-the-season-2-2026-12-12</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/pickleball-and-pints-4-2026-12-12</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/buddhist-mindful-meditation-group-all-are-welcome-3-2026-12-12</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://whatsnext.buzz/vista/events/dinner-and-a-movie-2026-12-12</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/escondido/events/market-on-the-plaza-2-2026-12-12</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://whatsnext.buzz/fallbrook/events/fun-belly-dance-class-saturdays-noon-classical-fusion-2026-12-12</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://whatsnext.buzz/escondido/events/living-nativity-2026-12-12</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://whatsnext.buzz/carlsbad/events/living-nativity-2-2026-12-12</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/kitten-yoga-2026-12-13</loc><lastmod>2026-11-25</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/north-county-fishermen-s-market-5-2026-12-13</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/christmas-experience-2026-12-13</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://whatsnext.buzz/vista/events/misadventure-co-yogabranch-sunday-sip-n-stretch-2026-12-13</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://whatsnext.buzz/vista/events/book-swap-colab-public-house-san-diego-2026-12-13</loc><lastmod>2026-11-25</lastmod></url>
@@ -195,534 +322,170 @@
   <url><loc>https://whatsnext.buzz/escondido/events/alcohol-ink-ornaments-class-2026-12-13</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://whatsnext.buzz/escondido/events/floral-resin-tray-workshop-2026-12-13</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/a-magical-cirque-christmas-at-frontwave-arena-2026-12-13</loc><lastmod>2026-11-26</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/live-music-at-the-jazzy-wishbone-25-2026-12-13</loc><lastmod>2026-11-26</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/top-gun-house-light-extravaganza-30-2026-12-13</loc><lastmod>2026-11-26</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/christmas-light-show-spectacular-2026-at-calvary-chapel-13-2026-12-13</loc><lastmod>2026-11-26</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/star-theatre-co-presents-annie-jr-4-2026-12-13</loc><lastmod>2026-11-26</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/live-music-at-coomber-craft-wines-34-2026-12-13</loc><lastmod>2026-11-26</lastmod></url>
-  <url><loc>https://whatsnext.buzz/escondido/events/red-cross-adult-pediatric-first-aid-cpr-aed-class-in-escondido-3-2026-12-13</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://whatsnext.buzz/escondido/events/red-cross-basic-life-support-class-in-escondido-3-2026-12-13</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://whatsnext.buzz/carlsbad/events/a-jazz-family-christmas-carol-singing-live-music-2026-12-13</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://whatsnext.buzz/carlsbad/events/free-yoga-in-the-park-2026-12-13</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/festive-felt-ornaments-2026-12-13</loc><lastmod>2026-11-25</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/epoxy-resin-art-gorgeous-geode-coasters-oceanside-2-2026-12-13</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/macrame-christmas-tree-ornaments-2026-12-13</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/cards-with-kate-2026-12-13</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/carols-cocoa-family-christmas-sing-along-in-oceanside-2026-12-13</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://whatsnext.buzz/carlsbad/events/suzies-casket-blue-park-suites-if-my-god-asked-you-more-2026-12-13</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://whatsnext.buzz/carlsbad/events/improv-community-jam-2026-12-13</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://whatsnext.buzz/carlsbad/events/core-coffee-2026-12-13</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/a-simple-life-walking-with-the-daodejing-tao-te-ching-4-2026-12-13</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://whatsnext.buzz/san-marcos/events/comic-signing-chris-ryall-jordan-hart-2026-12-13</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/sounds-of-the-season-3-2026-12-13</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/sunday-leathercrafting-workshops-2-2026-12-13</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/argentine-tango-by-the-beach-oceanside-3-2026-12-13</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/leathercrafting-stamping-bar-2-2026-12-13</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://whatsnext.buzz/carlsbad/events/sunday-stretch-sound-by-the-sea-5-2026-12-13</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://whatsnext.buzz/escondido/events/meditation-4-2026-12-13</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://whatsnext.buzz/carlsbad/events/beach-yoga-7-2026-12-13</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/table-25-oceanside-foodies-new-friends-6-2026-12-13</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/pickleball-5-2026-12-14</loc><lastmod>2026-11-26</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/exercise-class-13-2026-12-14</loc><lastmod>2026-11-26</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/monday-funday-activities-for-adults-w-disabilities-6-2026-12-14</loc><lastmod>2026-11-26</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/preschool-playtime-5-2026-12-14</loc><lastmod>2026-11-26</lastmod></url>
-  <url><loc>https://whatsnext.buzz/san-marcos/events/japanese-storytime-6-2026-12-14</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://whatsnext.buzz/san-marcos/events/west-pace-tabling-2026-12-14</loc><lastmod>2026-11-26</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/fit-fab-and-fun-5-2026-12-14</loc><lastmod>2026-11-26</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/tai-chi-for-arthritis-and-fall-prevention-11-2026-12-14</loc><lastmod>2026-11-26</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/insight-book-club-2-2026-12-14</loc><lastmod>2026-11-26</lastmod></url>
-  <url><loc>https://whatsnext.buzz/san-marcos/events/paws-to-read-2-2026-12-14</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://whatsnext.buzz/escondido/events/north-county-holiday-cafecito-winestop-business-networking-2nd-monday-dec-2026-12-14</loc><lastmod>2026-11-26</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/christmas-light-show-spectacular-2026-at-calvary-chapel-14-2026-12-14</loc><lastmod>2026-11-26</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/country-swing-inzane-6-2026-12-14</loc><lastmod>2026-11-26</lastmod></url>
-  <url><loc>https://whatsnext.buzz/carlsbad/events/san-diego-sabers-vs-salt-lake-ghost-riders-2-2026-12-14</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/live-music-at-coomber-craft-wines-35-2026-12-14</loc><lastmod>2026-11-26</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/misadventure-co-industry-night-every-monday-night-6-2026-12-14</loc><lastmod>2026-11-26</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/top-gun-house-light-extravaganza-31-2026-12-14</loc><lastmod>2026-11-26</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/sunset-trivia-at-the-belching-beaver-brewery-5-2026-12-14</loc><lastmod>2026-11-26</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/just-breathe-5-2026-12-14</loc><lastmod>2026-11-26</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/mah-jong-9-2026-12-14</loc><lastmod>2026-11-26</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/pinochle-9-2026-12-14</loc><lastmod>2026-11-26</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/malis-be-well-yoga-class-5-2026-12-14</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://whatsnext.buzz/san-marcos/events/adult-watercolor-class-2-2026-12-14</loc><lastmod>2026-11-26</lastmod></url>
-  <url><loc>https://whatsnext.buzz/carlsbad/events/int-l-cafe-at-pure-project-carlsbad-2-2026-12-14</loc><lastmod>2026-11-26</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/epoxy-resin-art-workshop-introductory-class-ocean-cheese-board-o-side-8-2026-12-14</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://whatsnext.buzz/san-marcos/events/preschool-dance-party-6-2026-12-15</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/baby-storytime-7-2026-12-15</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/tai-chi-for-arthritis-and-fall-prevention-12-2026-12-15</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/tween-time-5-2026-12-15</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/line-dancing-class-9-2026-12-15</loc><lastmod>2026-11-26</lastmod></url>
-  <url><loc>https://whatsnext.buzz/san-marcos/events/free-english-class-for-adults-clase-de-ingl-s-gratis-para-adultos-9-2026-12-15</loc><lastmod>2026-11-26</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/ged-test-preparation-math-science-10-2026-12-15</loc><lastmod>2026-11-26</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/west-coast-swing-mondays-in-oceanside-2026-12-14</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/holiday-introductory-class-ocean-cheese-board-oceanside-2026-12-14</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://whatsnext.buzz/fallbrook/events/holiday-lunch-2026-12-15</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/clases-de-ciudadan-a-por-vas-escuela-para-adultos-6-2026-12-15</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://whatsnext.buzz/san-marcos/events/holiday-program-2026-12-15</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/comedy-night-at-privateer-coal-fire-pizza-6-2026-12-15</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/content-clicks-2-2026-12-15</loc><lastmod>2026-11-26</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/live-music-at-coomber-craft-wines-36-2026-12-15</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/trivia-night-at-hangar76-6-2026-12-15</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/trivia-night-at-kilowatt-oceanside-6-2026-12-15</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/top-gun-house-light-extravaganza-32-2026-12-15</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/beginning-line-dancing-class-9-2026-12-15</loc><lastmod>2026-11-26</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/bridge-full-version-5-2026-12-15</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/chair-yoga-5-2026-12-15</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/christmas-light-show-spectacular-2026-at-calvary-chapel-15-2026-12-15</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/twisted-trivia-at-the-surf-club-6-2026-12-15</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://whatsnext.buzz/san-marcos/events/truecare-tabling-2026-12-15</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://whatsnext.buzz/san-marcos/events/edd-job-help-b-squeda-de-trabajo-por-edd-tabling-2-2026-12-15</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/table-edd-job-help-b-squeda-de-trabajo-por-edd-4-2026-12-15</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://whatsnext.buzz/san-marcos/events/knights-of-the-chess-table-6-2026-12-15</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/coloring-club-6-2026-12-15</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/sunset-trivia-at-green-cheek-beer-co-6-2026-12-15</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/teen-service-learning-orientation-3-2026-12-15</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://whatsnext.buzz/vista/events/resin-christmas-tree-or-wave-class-2026-12-15</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/mermaid-mirror-self-love-affirmation-workshop-oceanside-2-2026-12-15</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/trivia-night-at-south-o-brewery-6-2026-12-15</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/trivia-night-at-mission-ave-bar-and-grill-6-2026-12-15</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/the-session-a-lot-of-harmony-a-little-holiday-live-the-brooks-2026-12-15</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/moss-art-making-experience-2-2026-12-15</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://whatsnext.buzz/carlsbad/events/tinsel-arias-a-glittering-holiday-concert-2026-12-15</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/holiday-breads-of-the-world-workshop-at-weir-beer-vista-2026-12-15</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://whatsnext.buzz/escondido/events/lunch-bunch-the-grand-tea-room-2026-12-15</loc><lastmod>2026-11-26</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/tai-chi-for-mobility-6-2026-12-15</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://whatsnext.buzz/fallbrook/events/chair-yoga-evaluations-2026-12-15</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/rx-ballroom-class-10-2026-12-15</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/all-cancer-support-group-2-2026-12-15</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://whatsnext.buzz/escondido/events/the-group-coastal-escondido-kickoff-meeting-dec-15-2026-12-15</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/pathways-to-citizenship-tutoring-hour-5-2026-12-16</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/tremble-clefs-5-2026-12-16</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://whatsnext.buzz/san-marcos/events/san-marcos-local-authors-group-meeting-5-2026-12-16</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://whatsnext.buzz/carlsbad/events/cozmic-comedy-presents-night-of-comedy-2-2026-12-16</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://whatsnext.buzz/san-marcos/events/baby-storytime-8-2026-12-16</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/live-music-at-coomber-craft-wines-37-2026-12-16</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/salsa-cumbia-bachata-dancing-inzane-6-2026-12-16</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://whatsnext.buzz/carlsbad/events/drop-in-improv-with-patrick-mcinnis-6-2026-12-16</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/trivia-night-at-tap-that-6-2026-12-16</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/trivia-night-at-arrowood-golf-course-6-2026-12-16</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/top-gun-house-light-extravaganza-33-2026-12-16</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://whatsnext.buzz/san-marcos/events/happy-hour-and-live-music-at-twin-oaks-golf-course-6-2026-12-16</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/live-music-at-the-jazzy-wishbone-26-2026-12-16</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/wcv-book-club-2-2026-12-16</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/misadventure-co-trivia-night-every-wednesday-night-6-2026-12-16</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/exercise-class-14-2026-12-16</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/conversational-spanish-class-5-2026-12-16</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://whatsnext.buzz/fallbrook/events/a-frosted-affair-2026-thatbliss-weddings-x-monserate-winery-2026-12-16</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/mah-jong-10-2026-12-16</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/pinochle-10-2026-12-16</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/christmas-light-show-spectacular-2026-at-calvary-chapel-16-2026-12-16</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://whatsnext.buzz/san-marcos/events/cardboard-book-binding-2026-12-16</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/kids-crafternoon-3-2026-12-16</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/wizard-wednesday-pinball-tournament-2-2026-12-16</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://whatsnext.buzz/vista/events/teen-activity-gingerbread-houses-2026-12-16</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://whatsnext.buzz/san-marcos/events/coffee-connections-2-2026-12-16</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://whatsnext.buzz/san-marcos/events/smyp-happy-hour-the-mining-company-2026-12-16</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://whatsnext.buzz/carlsbad/events/adventures-boarding-home-cafe-d-d-2-2026-12-16</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/christmas-films-twisted-trivia-2026-12-16</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/chair-yoga-for-adults-4-2026-12-17</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/zumba-5-2026-12-17</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/burtech-christmas-market-2026-12-16</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/holiday-wreath-workshop-2026-12-17</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/ocean-sea-glass-and-resin-art-workshop-painting-oceanside-2-2026-12-17</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://whatsnext.buzz/san-marcos/events/family-storytime-8-2026-12-17</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://whatsnext.buzz/san-marcos/events/free-english-class-for-adults-clase-de-ingl-s-gratis-para-adultos-10-2026-12-17</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://whatsnext.buzz/san-marcos/events/crochet-and-knit-club-5-2026-12-17</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/christmas-light-show-spectacular-2026-at-calvary-chapel-17-2026-12-17</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://whatsnext.buzz/vista/events/a-merry-little-christmas-dinner-2026-12-17</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/trivia-508-tavern-6-2026-12-17</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/social-bridge-5-2026-12-17</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/karaoke-night-at-tap-that-6-2026-12-17</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/acbl-bridge-set-fee-5-2026-12-17</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/beginning-line-dancing-class-10-2026-12-17</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://whatsnext.buzz/san-marcos/events/cafecito-business-networking-san-marcos-3rd-thursday-dec-2026-12-17</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/line-dancing-class-10-2026-12-17</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/oceanside-s-certified-farmer-s-market-6-2026-12-17</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/rooftop-yoga-at-cococabana-6-2026-12-17</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/teen-film-afternoon-5-2026-12-17</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/ged-test-preparation-math-science-11-2026-12-17</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://whatsnext.buzz/vista/events/table-aging-and-independence-2026-12-17</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/sterling-silver-ring-band-workshop-stix-and-stoned-at-covet-art-gallery-3-2026-12-17</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/family-storytime-7-2026-12-17</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/adult-ceramics-class-with-alex-2-2026-12-17</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://whatsnext.buzz/carlsbad/events/adaptconnect-paint-night-2026-12-17</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/live-music-at-the-jazzy-wishbone-27-2026-12-17</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/top-gun-house-light-extravaganza-34-2026-12-17</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/holiday-gift-market-3-2026-12-17</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/bingo-night-belching-beaver-brewery-6-2026-12-17</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://whatsnext.buzz/carlsbad/events/find-your-party-boarding-home-cafe-carlsbad-2-2026-12-17</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/live-music-at-south-o-brewery-6-2026-12-17</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://whatsnext.buzz/carlsbad/events/her-wild-becoming-opening-reception-makers-market-2026-12-17</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/line-dancing-thursdays-inzane-6-2026-12-17</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/misadventure-co-murder-mystery-night-3-2026-12-17</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/live-music-at-coomber-craft-wines-38-2026-12-17</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/bingo-night-at-booze-bros-6-2026-12-17</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://whatsnext.buzz/bonsall/events/bonsall-chamber-of-commerce-connections-cocktails-mixer-2-2026-12-17</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/bereavement-support-group-5-2026-12-17</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://whatsnext.buzz/vista/events/glass-wreath-making-class-2026-12-17</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/tai-chi-for-flow-mastery-5-2026-12-17</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/rx-ballroom-class-11-2026-12-17</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://whatsnext.buzz/san-marcos/events/cafecito-latino-business-networking-en-espa-ol-north-county-san-marcos-3-2026-12-17</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/intro-to-the-art-of-sushi-san-diego-tickets-2-2026-12-17</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://whatsnext.buzz/carlsbad/events/amplified-holiday-party-free-2026-12-17</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/comedy-for-the-people-holiday-comedy-show-toy-drive-2026-12-17</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://whatsnext.buzz/vista/events/jingle-mingle-open-house-2026-12-18</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/beginner-ukulele-3-2026-12-18</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/christmas-family-movie-night-2026-12-18</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/holiday-lights-at-agsem-4-2026-12-18</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/table-alpha-project-3-2026-12-18</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/cyber-seniors-job-skills-technology-training-3-2026-12-18</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/misadventure-co-live-music-every-friday-saturday-11-2026-12-18</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://whatsnext.buzz/escondido/events/amahl-and-the-night-visitors-2026-12-18</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://whatsnext.buzz/carlsbad/events/mistletoe-melodies-with-erica-marie-2026-12-18</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/live-music-at-coomber-craft-wines-39-2026-12-18</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://whatsnext.buzz/carlsbad/events/improv-comedy-show-2-2026-12-18</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://whatsnext.buzz/fallbrook/events/classic-movie-night-it-s-a-wonderful-life-1946-2026-12-18</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/live-music-at-junkyard-sports-bar-grill-12-2026-12-18</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/ukulele-practice-5-2026-12-18</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/candlelight-christmas-classics-2026-12-18</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/exercise-class-15-2026-12-18</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://whatsnext.buzz/san-marcos/events/tots-and-blocks-5-2026-12-18</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/bridge-5-2026-12-18</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/fix-it-fridays-6-2026-12-18</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://whatsnext.buzz/san-marcos/events/fiction-addiction-san-marcos-book-club-2-2026-12-18</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://whatsnext.buzz/escondido/events/east-valley-parkway-business-district-merchant-meeting-2-2026-12-18</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/christmas-light-show-spectacular-2026-at-calvary-chapel-18-2026-12-18</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://whatsnext.buzz/carlsbad/events/satin-dollz-fri-dec-18-2026-speakeasy-christmas-in-carlsbad-ca-2026-12-18</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://whatsnext.buzz/vista/events/cowboy-christmas-2026-12-18</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/live-music-at-the-jazzy-wishbone-28-2026-12-18</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/friday-night-comedy-6-2026-12-18</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/candlelight-christmas-carols-on-strings-2026-12-18</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/live-music-at-the-pour-house-11-2026-12-18</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://whatsnext.buzz/carlsbad/events/san-diego-sabers-vs-bremerton-sockeyes-2026-12-18</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/top-gun-house-light-extravaganza-35-2026-12-18</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://whatsnext.buzz/escondido/events/flower-circle-winter-solstice-soir-e-december-flowers-tea-ritual-2026-12-18</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/gingerbread-dam-speakeasy-5-2026-12-18</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://whatsnext.buzz/fallbrook/events/learn-to-throw-exploring-the-wheel-2026-12-18</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/north-county-parkinson-s-support-group-2-2026-12-18</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/agsem-s-holiday-lights-5-2026-12-18</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/sounds-of-the-season-4-2026-12-18</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://whatsnext.buzz/san-marcos/events/live-music-ed-burtnette-2026-12-18</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/holiday-twisted-trivia-2026-12-18</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/a-christmas-with-nathan-pacheco-the-san-diego-saints-choir-2026-12-19</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/portal-radiance-2026-12-19</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://whatsnext.buzz/san-marcos/events/a-lovely-leap-into-holiday-wishes-2026-12-19</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://whatsnext.buzz/vista/events/taylor-swift-swiftmas-karaoke-2026-12-19</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://whatsnext.buzz/carlsbad/events/mistletoe-melodies-with-erica-marie-2-2026-12-19</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/live-music-at-coomber-craft-wines-40-2026-12-19</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/misadventure-co-live-music-every-friday-saturday-12-2026-12-19</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/vista-farmers-market-6-2026-12-19</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/wish-tins-2026-12-19</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/holiday-mini-makers-market-2026-12-19</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/reins-cares-equine-therapy-support-group-2-2026-12-19</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://whatsnext.buzz/carlsbad/events/alpha-kappa-alpha-sorority-inc-omega-omicron-omega-chapter-anniversary-10-2026-12-19</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://whatsnext.buzz/escondido/events/a-charlie-brown-christmas-5k-10k-san-diego-2026-12-19</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/oceanside-lobster-and-seafood-festival-2026-12-19</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://whatsnext.buzz/san-marcos/events/a-lovely-leap-into-winter-wonderland-2026-12-19</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/gingerbread-dam-speakeasy-6-2026-12-19</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/black-ink-painting-w-brenda-2-2026-12-19</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/christmas-light-show-spectacular-2026-at-calvary-chapel-19-2026-12-19</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://whatsnext.buzz/carlsbad/events/tranq-elsie-copingwithtomorrow-lookoutbelow-seagull-trash-2026-12-19</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/christmas-spectacular-at-the-star-theatre-2026-12-19</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://whatsnext.buzz/carlsbad/events/the-sticky-sweets-at-the-landings-in-carlsbad-dec-19th-6-9pm-2026-12-19</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/nathan-pacheco-christmas-concert-2026-12-19</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://whatsnext.buzz/carlsbad/events/satin-dollz-sat-dec-19-2026-speakeasy-christmas-in-carlsbad-ca-2026-12-19</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://whatsnext.buzz/carlsbad/events/perfect-blend-returns-to-cbar-carlsbad-2026-12-19</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/live-music-at-the-pour-house-12-2026-12-19</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://whatsnext.buzz/carlsbad/events/adventures-arcana-brewing-d-d-2-2026-12-19</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/live-music-at-the-jazzy-wishbone-29-2026-12-19</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/slabratory-xmas-show-ignite-death-by-stereo-year-of-the-cobra-stretcher-2026-12-19</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/top-gun-house-light-extravaganza-36-2026-12-19</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/agsem-s-holiday-lights-6-2026-12-19</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://whatsnext.buzz/escondido/events/crochet-a-cute-reindeer-candy-cane-holder-2026-12-19</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://whatsnext.buzz/escondido/events/christmas-needle-felting-puppy-in-a-present-ornament-2026-12-19</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/sounds-of-the-season-5-2026-12-19</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://whatsnext.buzz/escondido/events/wet-felt-bookmark-workshop-2026-12-19</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/2nd-annual-christmas-sweater-party-junkayrd-oceanside-2026-12-19</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://whatsnext.buzz/carlsbad/events/san-diego-sabers-vs-bremerton-sockeyes-2-2026-12-19</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://whatsnext.buzz/escondido/events/guided-open-play-escondido-ca-4-2026-12-20</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/socal-news-outlet-toy-drive-2026-12-19</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/escondido/events/strong-body-liberated-life-2026-12-19</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/ultraviolet-3d-larry-s-beach-club-2026-12-19</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://whatsnext.buzz/vista/events/holiday-cookie-and-beer-tasting-2026-12-20</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/epoxy-resin-marble-crystals-cheeseboard-oceanside-2-2026-12-20</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://whatsnext.buzz/escondido/events/holiday-party-orfila-vineyards-2026-12-20</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/sunset-dance-party-sunset-sessions-vol-27-with-special-guest-sabo-2026-12-20</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/the-hangar-76-holiday-market-2026-12-20</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/alcohol-ink-workshop-wine-glasses-or-coasters-oceanside-2-2026-12-20</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://whatsnext.buzz/escondido/events/north-county-san-diego-singles-speed-dating-ages-60-75-2026-12-20</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/christmas-light-show-spectacular-2026-at-calvary-chapel-20-2026-12-20</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/top-gun-house-light-extravaganza-37-2026-12-20</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://whatsnext.buzz/carlsbad/events/the-erasers-holiday-special-2-2026-12-20</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/north-county-fishermen-s-market-6-2026-12-20</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/live-music-at-coomber-craft-wines-41-2026-12-20</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/live-music-at-the-jazzy-wishbone-30-2026-12-20</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://whatsnext.buzz/vista/events/christmas-at-the-avo-2026-12-20</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://whatsnext.buzz/carlsbad/events/breakfast-with-santa-at-dave-buster-s-carlsbad-2026-12-20</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://whatsnext.buzz/vista/events/horse-leadership-experience-with-breath-sound-meditation-2026-12-20</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://whatsnext.buzz/escondido/events/free-hawaiian-jujitsu-seminar-2026-12-20</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/sounds-of-the-season-6-2026-12-20</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/carlsbad/events/thunderbird-mountain-band-coyote-bar-grill-2-2026-12-20</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/holiday-lights-at-agsem-5-2026-12-20</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/pressed-flower-resin-jewelry-workshop-beginner-friendly-oceanside-ca-2026-12-20</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/portal-solstice-2026-12-21</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/oceanside-shock-hockey-home-game-at-frontwave-arena-6-2026-12-21</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://whatsnext.buzz/san-marcos/events/japanese-storytime-7-2026-12-21</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/the-nightmare-before-christmas-workshop-2026-12-21</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/cafecito-business-networking-oceanside-3rd-monday-dec-2026-12-21</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/exercise-class-16-2026-12-21</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/live-music-at-coomber-craft-wines-42-2026-12-21</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/christmas-art-camp-at-oceanside-art-collective-2026-12-21</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/senior-book-club-2-2026-12-21</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/just-breathe-6-2026-12-21</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/monday-funday-activities-for-adults-w-disabilities-7-2026-12-21</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/pinochle-11-2026-12-21</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/country-swing-inzane-7-2026-12-21</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/tai-chi-for-arthritis-and-fall-prevention-13-2026-12-21</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/misadventure-co-industry-night-every-monday-night-7-2026-12-21</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/pickleball-6-2026-12-21</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/top-gun-house-light-extravaganza-38-2026-12-21</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/sunset-trivia-at-the-belching-beaver-brewery-6-2026-12-21</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/christmas-light-show-spectacular-2026-at-calvary-chapel-21-2026-12-21</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/mah-jong-11-2026-12-21</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/fit-fab-and-fun-6-2026-12-21</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/malis-be-well-yoga-class-6-2026-12-21</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://whatsnext.buzz/carlsbad/events/winter-solstice-candlelit-meditation-sound-bath-2026-12-21</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/social-pickleball-in-oceanside-5-2026-12-21</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://whatsnext.buzz/escondido/events/winter-camp-2026-12-21</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/mommy-and-me-sourdough-class-2026-12-21</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/tai-chi-for-arthritis-and-fall-prevention-14-2026-12-22</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://whatsnext.buzz/vista/events/love-to-swim-fundraiser-day-at-best-pizza-brew-2026-12-22</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/trivia-night-at-hangar76-7-2026-12-22</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/trivia-night-at-kilowatt-oceanside-7-2026-12-22</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/beginning-line-dancing-class-11-2026-12-22</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/bridge-full-version-6-2026-12-22</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/monthly-food-distribution-w-feeding-sd-vcc-2-2026-12-22</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/trivia-night-at-south-o-brewery-7-2026-12-22</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/christmas-light-show-spectacular-2026-at-calvary-chapel-22-2026-12-22</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/coloring-club-7-2026-12-22</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/comedy-night-at-privateer-coal-fire-pizza-7-2026-12-22</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/twisted-trivia-at-the-surf-club-7-2026-12-22</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/sunset-trivia-at-green-cheek-beer-co-7-2026-12-22</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/top-gun-house-light-extravaganza-39-2026-12-22</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/line-dancing-class-11-2026-12-22</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/chair-yoga-6-2026-12-22</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/tai-chi-for-mobility-7-2026-12-22</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/mastermind-meeting-2-2026-12-22</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/line-dancing-lessons-practice-2-2026-12-22</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/rx-ballroom-class-12-2026-12-22</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://whatsnext.buzz/san-marcos/events/knights-of-the-chess-table-7-2026-12-22</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/live-music-at-coomber-craft-wines-43-2026-12-22</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/trivia-night-at-mission-ave-bar-and-grill-7-2026-12-22</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/baby-storytime-9-2026-12-22</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/carlsbad/events/cacao-tasting-experience-in-carlsbad-taste-peru-s-finest-cacao-3-2026-12-22</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/red-cross-blood-drive-2026-12-23</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/pathways-to-citizenship-tutoring-hour-6-2026-12-23</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/live-music-at-coomber-craft-wines-44-2026-12-23</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/trivia-night-at-tap-that-7-2026-12-23</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/exercise-class-17-2026-12-23</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/conversational-spanish-class-6-2026-12-23</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/tremble-clefs-6-2026-12-23</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://whatsnext.buzz/san-marcos/events/san-marcos-local-authors-group-meeting-6-2026-12-23</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/tamale-bingo-2026-12-22</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://whatsnext.buzz/carlsbad/events/happy-blue-marble-full-moon-festivus-2026-12-23</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/mah-jong-12-2026-12-23</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/pinochle-12-2026-12-23</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/christmas-light-show-spectacular-2026-at-calvary-chapel-23-2026-12-23</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/trivia-night-at-arrowood-golf-course-7-2026-12-23</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/salsa-cumbia-bachata-dancing-inzane-7-2026-12-23</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/misadventure-co-trivia-night-every-wednesday-night-7-2026-12-23</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/top-gun-house-light-extravaganza-40-2026-12-23</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/bingo-night-at-booze-bros-7-2026-12-24</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://whatsnext.buzz/carlsbad/events/christmas-eve-candlelit-sound-bath-2026-12-24</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/line-dancing-thursdays-inzane-7-2026-12-24</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/karaoke-night-at-tap-that-7-2026-12-24</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/live-music-at-coomber-craft-wines-45-2026-12-24</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/bingo-night-belching-beaver-brewery-7-2026-12-24</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/line-dancing-class-12-2026-12-24</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/oceanside-s-certified-farmer-s-market-7-2026-12-24</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/beginning-line-dancing-class-12-2026-12-24</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/acbl-bridge-set-fee-6-2026-12-24</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/social-bridge-6-2026-12-24</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/christmas-light-show-spectacular-2026-at-calvary-chapel-24-2026-12-24</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/trivia-508-tavern-7-2026-12-24</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/exercise-class-18-2026-12-25</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/beginner-ukulele-4-2026-12-25</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/bridge-6-2026-12-25</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/fix-it-fridays-7-2026-12-25</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/live-music-at-junkyard-sports-bar-grill-14-2026-12-25</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/christmas-light-show-spectacular-2026-at-calvary-chapel-25-2026-12-25</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/live-music-at-coomber-craft-wines-46-2026-12-25</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/friday-night-comedy-7-2026-12-25</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/karaoke-night-at-arrowood-golf-course-4-2026-12-25</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/misadventure-co-live-music-every-friday-saturday-13-2026-12-25</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/top-gun-house-light-extravaganza-42-2026-12-25</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/vista-farmers-market-7-2026-12-26</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/mystic-soul-ritual-shop-spiritual-faire-2-2026-12-26</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/christmas-light-show-spectacular-2026-at-calvary-chapel-26-2026-12-26</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://whatsnext.buzz/escondido/events/red-nose-reindeer-tournament-2026-12-24</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/night-at-the-museum-at-mission-san-luis-rey-2026-12-26</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/live-music-at-coomber-craft-wines-47-2026-12-26</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/misadventure-co-live-music-every-friday-saturday-14-2026-12-26</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/gingerbread-dam-speakeasy-7-2026-12-26</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/top-gun-house-light-extravaganza-43-2026-12-26</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/north-county-fishermen-s-market-7-2026-12-27</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/live-music-at-coomber-craft-wines-48-2026-12-27</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/mending-meetup-w-good-neighbor-thrift-2-2026-12-27</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/top-gun-house-light-extravaganza-44-2026-12-27</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/christmas-light-show-spectacular-2026-at-calvary-chapel-27-2026-12-27</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://whatsnext.buzz/carlsbad/events/magic-martinis-four-seasons-aviara-2026-12-27</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://whatsnext.buzz/carlsbad/events/coastal-hobby-sampler-try-3-new-things-in-1-afternoon-carlsbad-2026-12-27</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/misadventure-co-industry-night-every-monday-night-8-2026-12-28</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/tai-chi-for-arthritis-and-fall-prevention-15-2026-12-28</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/country-swing-inzane-8-2026-12-28</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/top-gun-house-light-extravaganza-45-2026-12-28</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/monday-funday-activities-for-adults-w-disabilities-8-2026-12-28</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/live-music-at-coomber-craft-wines-49-2026-12-28</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/sunset-trivia-at-the-belching-beaver-brewery-7-2026-12-28</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/christmas-light-show-spectacular-2026-at-calvary-chapel-28-2026-12-28</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/malis-be-well-yoga-class-7-2026-12-28</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/paint-sip-at-green-cheek-beer-co-2-2026-12-28</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/san-diego-clippers-home-game-at-frontwave-arena-7-2026-12-28</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/carlsbad/events/int-l-cafe-at-pure-project-carlsbad-3-2026-12-28</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/tai-chi-for-mobility-8-2026-12-29</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/christmas-light-show-spectacular-2026-at-calvary-chapel-29-2026-12-29</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/rx-ballroom-class-13-2026-12-29</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/sunset-trivia-at-green-cheek-beer-co-8-2026-12-29</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/line-dancing-class-13-2026-12-29</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/trivia-night-at-hangar76-8-2026-12-29</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/trivia-night-at-mission-ave-bar-and-grill-8-2026-12-29</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/trivia-night-at-south-o-brewery-8-2026-12-29</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/live-music-at-coomber-craft-wines-50-2026-12-29</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/san-diego-clippers-home-game-at-frontwave-arena-8-2026-12-29</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/beginning-line-dancing-class-13-2026-12-29</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/bridge-full-version-7-2026-12-29</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/chair-yoga-7-2026-12-29</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/tai-chi-for-arthritis-and-fall-prevention-16-2026-12-29</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/san-marcos/events/edd-job-help-b-squeda-de-trabajo-por-edd-tabling-3-2026-12-29</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/escondido/events/money-101-knowledge-nibbles-2-2026-12-29</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/san-marcos/events/knights-of-the-chess-table-8-2026-12-29</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/teen-service-learning-orientation-4-2026-12-29</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/twisted-trivia-at-the-surf-club-8-2026-12-29</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://whatsnext.buzz/escondido/events/north-county-san-diego-singles-speed-dating-ages-30-44-2026-12-29</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/trivia-night-at-kilowatt-oceanside-8-2026-12-29</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/comedy-night-at-privateer-coal-fire-pizza-8-2026-12-29</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/top-gun-house-light-extravaganza-46-2026-12-29</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/baby-storytime-10-2026-12-29</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/pathways-to-citizenship-tutoring-hour-7-2026-12-30</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/san-marcos/events/san-marcos-local-authors-group-meeting-7-2026-12-30</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/conversational-spanish-class-7-2026-12-30</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/salsa-cumbia-bachata-dancing-inzane-8-2026-12-30</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/live-music-at-coomber-craft-wines-51-2026-12-30</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/live-music-at-the-jazzy-wishbone-36-2026-12-30</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/trivia-night-at-arrowood-golf-course-8-2026-12-30</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/exercise-class-19-2026-12-30</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/pinochle-13-2026-12-30</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/tremble-clefs-7-2026-12-30</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/new-year-s-eve-eve-closing-reception-for-celebrating-light-2026-12-30</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/mah-jong-13-2026-12-30</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/christmas-light-show-spectacular-2026-at-calvary-chapel-30-2026-12-30</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://whatsnext.buzz/vista/events/scrap-and-yap-a-2026-memory-recap-2026-12-30</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/misadventure-co-trivia-night-every-wednesday-night-8-2026-12-30</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/trivia-night-at-tap-that-8-2026-12-30</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/live-music-at-the-jazzy-wishbone-37-2026-12-31</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/line-dancing-thursdays-inzane-8-2026-12-31</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/christmas-light-show-spectacular-2026-at-calvary-chapel-31-2026-12-31</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/karaoke-night-at-tap-that-8-2026-12-31</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/trivia-508-tavern-8-2026-12-31</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/bingo-night-belching-beaver-brewery-8-2026-12-31</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/social-bridge-7-2026-12-31</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/line-dancing-class-14-2026-12-31</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/new-year-s-eve-party-at-the-rooftop-bar-9pm-1am-21-party-2026-12-31</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/acbl-bridge-set-fee-7-2026-12-31</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://whatsnext.buzz/carlsbad/events/new-years-eve-at-breathe-degrees-la-costa-2026-12-31</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://whatsnext.buzz/carlsbad/events/new-years-eve-candelit-sound-bath-reiki-2026-12-31</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/live-music-at-coomber-craft-wines-52-2026-12-31</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/bingo-night-at-booze-bros-8-2026-12-31</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/oceanside-s-certified-farmer-s-market-8-2026-12-31</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/tai-chi-for-flow-mastery-6-2026-12-31</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/san-diego-clippers-home-game-at-frontwave-arena-9-2026-12-31</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/beginning-line-dancing-class-14-2026-12-31</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://whatsnext.buzz/vista/events/new-year-s-eve-at-bodybar-2026-12-31</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/friday-night-comedy-8-2027-01-01</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/live-music-at-coomber-craft-wines-53-2027-01-01</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/live-music-at-junkyard-sports-bar-grill-16-2027-01-01</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/first-friday-at-tremont-collective-2-2027-01-01</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/live-music-at-the-jazzy-wishbone-39-2027-01-02</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/live-music-at-the-pour-house-16-2027-01-02</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/vista-farmers-market-8-2027-01-02</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://whatsnext.buzz/carlsbad/events/new-year-s-eve-at-dave-buster-s-tickets-2026-12-31</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/frontwave-arena-collectibles-expo-2027-01-02</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/live-music-at-coomber-craft-wines-54-2027-01-02</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/top-gun-house-light-extravaganza-50-2027-01-02</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://whatsnext.buzz/escondido/events/the-16th-annual-art-a-thon-2027-01-02</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://whatsnext.buzz/carlsbad/events/2027-jan-3-azazie-san-diego-pop-up-free-tickets-available-2027-01-03</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/live-music-at-the-jazzy-wishbone-40-2027-01-03</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/live-music-at-coomber-craft-wines-55-2027-01-03</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/top-gun-house-light-extravaganza-51-2027-01-03</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/north-county-fishermen-s-market-8-2027-01-03</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://whatsnext.buzz/carlsbad/events/reformer-resolutions-2027-01-03</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/sunset-trivia-at-the-belching-beaver-brewery-8-2027-01-04</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/pinochle-14-2027-01-04</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/country-swing-inzane-9-2027-01-04</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/pickleball-7-2027-01-04</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/just-breathe-7-2027-01-04</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/fit-fab-and-fun-7-2027-01-04</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/mah-jong-14-2027-01-04</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/exercise-class-20-2027-01-04</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://whatsnext.buzz/fallbrook/events/toddler-me-music-class-2027-01-04</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/monday-funday-activities-for-adults-w-disabilities-9-2027-01-04</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/preschool-playtime-6-2027-01-04</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/tai-chi-for-arthritis-and-fall-prevention-17-2027-01-04</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://whatsnext.buzz/fallbrook/events/mahjong-mondays-2027-01-04</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/top-gun-house-light-extravaganza-52-2027-01-04</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/baby-storytime-11-2027-01-05</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/sunset-trivia-at-green-cheek-beer-co-9-2027-01-05</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/trivia-night-at-south-o-brewery-9-2027-01-05</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/comedy-night-at-privateer-coal-fire-pizza-9-2027-01-05</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/twisted-trivia-at-the-surf-club-9-2027-01-05</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/trivia-night-at-mission-ave-bar-and-grill-9-2027-01-05</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/line-dancing-class-15-2027-01-05</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/bridge-full-version-8-2027-01-05</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/tai-chi-for-arthritis-and-fall-prevention-18-2027-01-05</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/beginning-line-dancing-class-15-2027-01-05</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/clases-de-ciudadan-a-por-vas-escuela-para-adultos-7-2027-01-05</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://whatsnext.buzz/fallbrook/events/feeding-san-diego-2027-01-05</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/red-cross-blood-drive-2-2027-01-05</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/table-edd-job-help-b-squeda-de-trabajo-por-edd-5-2027-01-05</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://whatsnext.buzz/fallbrook/events/teen-game-time-2027-01-05</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://whatsnext.buzz/fallbrook/events/d-a-de-reyes-community-celebration-2027-01-05</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/trivia-night-at-kilowatt-oceanside-9-2027-01-05</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/trivia-night-at-hangar76-9-2027-01-05</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/salsa-cumbia-bachata-dancing-inzane-9-2027-01-06</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/government-affairs-meeting-2-2027-01-06</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/trivia-night-at-arrowood-golf-course-9-2027-01-06</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/trivia-night-at-tap-that-9-2027-01-06</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/conversational-spanish-class-8-2027-01-06</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/pinochle-15-2027-01-06</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://whatsnext.buzz/carlsbad/events/trey-hill-le-papagayo-carlsbad-2027-01-05</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://whatsnext.buzz/fallbrook/events/bilingual-preschool-storytime-2027-01-06</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/exercise-class-21-2027-01-06</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/mah-jong-15-2027-01-06</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://whatsnext.buzz/fallbrook/events/chess-club-2027-01-06</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/kids-crafternoon-4-2027-01-06</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://whatsnext.buzz/fallbrook/events/zumba-6-2027-01-06</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/pathways-to-citizenship-tutoring-hour-8-2027-01-06</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://whatsnext.buzz/carlsbad/events/carlsbad-speed-dating-for-singles-age-30s-40s-ca-arcana-brewing-company-2027-01-07</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://whatsnext.buzz/carlsbad/events/unleash-your-inner-goddess-women-s-retreat-2027-01-07</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://whatsnext.buzz/carlsbad/events/cafecito-business-networking-carlsbad-1st-thursday-jan-2027-01-07</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/paws-to-read-3-2027-01-07</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/after-school-homework-help-2027-01-07</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/thursday-blacksmithing-adult-101-january-2027-01-07</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://whatsnext.buzz/carlsbad/events/next-stop-comedy-at-costa-azul-winery-carlsbad-ca-2027-01-08</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://whatsnext.buzz/san-marcos/events/join-girl-scouts-richland-elementary-school-info-session-library-2027-01-08</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://whatsnext.buzz/san-marcos/events/osha-30-general-safety-in-person-jan-9-10-16-17-2027-250-2027-01-09</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/floral-jewelry-resin-art-casting-flowers-with-uv-resin-oceanside-2-2027-01-09</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/athx-pft-2027-01-09</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/silent-disco-neon-glow-paint-experience-4-2027-01-09</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://whatsnext.buzz/san-marcos/events/free-osha-10-hour-safety-training-jan-9-10-2027-san-marcos-ca-2027-01-09</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://whatsnext.buzz/carlsbad/events/wset-level-1-wine-course-carlsbad-taught-by-a-master-of-wine-2027-01-09</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://whatsnext.buzz/vista/events/usc-marshall-alumni-sd-north-county-luncheon-vista-village-pub-2-2027-01-12</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/breathwork-somatic-release-an-activating-breathwork-experience-2027-01-10</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://whatsnext.buzz/carlsbad/events/carlsbad-speed-dating-for-singles-age-20s-30s-calsbad-ca-2027-01-14</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://whatsnext.buzz/vista/events/cafecito-latino-networking-en-espanol-north-county-vista-2nd-jueves-jan-2027-01-14</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://whatsnext.buzz/carlsbad/events/get-your-shift-together-2027-01-15</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://whatsnext.buzz/escondido/events/next-stop-comedy-at-backyard-brewery-escondido-ca-2027-01-16</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://whatsnext.buzz/escondido/events/de-inquilino-a-due-o-clase-gratuita-2027-01-16</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://whatsnext.buzz/fallbrook/events/comida-y-cultura-2027-01-16</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://whatsnext.buzz/escondido/events/needle-felted-mandala-2027-01-16</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://whatsnext.buzz/carlsbad/events/women-s-learn-to-play-chess-class-social-21-carlsbad-2027-01-17</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://whatsnext.buzz/escondido/events/beginner-knitting-series-jan-17th-jan-24th-and-jan-31st-2027-01-17</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/2027-dr-martin-luther-king-jr-prayer-breakfast-2027-01-18</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://whatsnext.buzz/carlsbad/events/cozy-winter-flavors-spent-grain-breadmaking-at-pizza-port-bressi-ranch-2027-01-19</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://whatsnext.buzz/carlsbad/events/adventures-boarding-home-cafe-daggerheart-2-2027-01-20</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/interpersonal-communication-public-speaking-in-person-2027-01-20</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://whatsnext.buzz/oceanside/events/beeswax-candle-making-workshop-oceanside-2-2027-01-22</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://whatsnext.buzz/fallbrook/events/the-art-of-human-to-human-connection-2027-01-22</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://whatsnext.buzz/carlsbad/events/free-yoga-classes-this-weekend-2027-01-23</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://whatsnext.buzz/escondido/events/latte-art-class-2027-01-23</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://whatsnext.buzz/oceanside/events/the-django-reinhardt-birthday-show-2027-01-23</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/handmade-sushi-with-chef-krong-sushi-making-cooking-class-in-san-diego-classpop-2027-01-24</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/escondido/events/north-county-cafecito-winestop-business-networking-4th-monday-jan-2027-01-25</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/health-screenings-blood-sugar-blood-pressure-bmi-2027-01-27</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/evaluaciones-de-salud-sin-costo-2027-01-27</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/peque-os-pasos-para-prevenir-la-diabetes-2027-01-27</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/start-small-to-prevent-diabetes-2027-01-27</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/escondido/events/music-wine-a-sensory-experience-wine-on-a-different-note-2027-01-27</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/fallbrook/events/new-year-new-habits-2027-01-28</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/escondido/events/the-north-county-leadership-summit-powered-by-live2lead-2027-01-28</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/carlsbad/events/party-fitness-wellness-event-second-edition-2027-01-30</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/socal-pro-wrestling-2027-01-30</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/escondido/events/cafecito-business-networking-escondido-1st-tuesday-feb-2027-02-02</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/carlsbad/events/carlsbad-find-your-valentine-speed-dating-for-singles-age-40s-50s-ca-2027-02-04</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/littles-n-lucha-oceanside-6pm-show-all-ages-2027-02-06</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/littles-n-lucha-oceanside-9pm-show-21-2027-02-06</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/say-what-interpersonal-communication-in-person-2027-02-11</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/carlsbad/events/carlsbad-find-your-valentine-singles-mixer-party-age-25-45-ca-2027-02-13</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/vista/events/tantra-date-night-for-couples-vista-ca-2027-02-13</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://whatsnext.buzz/oceanside/events/battalion-of-saints-in-oceanside-ca-pour-house-2027-02-20</loc><lastmod>2026-12-09</lastmod></url>
 </urlset>
